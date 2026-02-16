@@ -1,0 +1,8 @@
+.{
+    .name = .zigfire,
+    .version = "0.0.0",
+    .fingerprint = 0xa807730742cb5aaf,
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "af" },
+}
